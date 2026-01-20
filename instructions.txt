@@ -1,0 +1,15 @@
+I want to create a website where one inputs a linkedin username and my software scrapes all the posts they have made, about me section and generally any text tehy have written to 
+
+1. detect how likley AI has written these
+2. detect the protentionsess of their posts i.e. anecdotal examples to assert methods, beleiffs or similar
+3. and the truthfulness of their posts or if it simply likley they are overhyping or being over enthusiastic to try and land employment oppertunities
+
+the framework for this will be a central control daemon in python and a modern AI chatbot style front end; A username is inputted and the above findings are published below.
+
+finally, from the findings gatehred i want a narrative descirption comprising of very saracstic and degrading (comedy) remarks on the person, including what they are doing, their level of splopmaxxing and level of congratulating other people and thanking people where it is unnecesary 
+
+method:
+
+if scraping is required in python, use tls-request library as this avoids anti bot by forging the tls hand shake
+
+for determingin the level of AI generated content academic papers may need to be sought out and their theories implmenetd
